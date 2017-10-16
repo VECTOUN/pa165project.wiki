@@ -6,13 +6,14 @@ In the first milestone each of us should do following:
   * Each test should test all methods from the Dao interface and test extreme cases. Each test should test only one situation. (E.g. one test if the method throws a nullpointer exception for null argument given and another test for testing that the method returned null when nothing was found.)
 
 Entities that we should create:
-* Some creatures (e.g. HeadlessZombie, ThreeLegBigChickenBadassMutant,...)
-  * With attributes like name, weight, height, agility, level of badassness,...
-* Some weapons (e.g. Shotgun, AK47,...)
-  * With attributes like name, gun-reach, ammunation used,...
+* Monster (e.g. HeadlessZombie, ThreeLegBigChickenBadassMutant,...)
+  * With attributes like id, name, weight, height, agility, level of badassness,...
+* Weapon (e.g. Shotgun, AK47,...)
+  * With attributes like id, name, gun-reach, ammunation used,...
 * Areas where the monsters live
-  * With attributes like name, description, area
-We should have atleast one creature, one weapon and one area. I am not sure if we should create User entity since the app should distinguish between a regular user and admin. But since we do not have to implement all entities in the first milestone, we can delay this decision to the next milestone.
+  * With attributes like id, name, description, area
+* User
+  * With attributes like id, first name, second name, role{admin, regular user}, age ...
 
 In every class that you create, add a `@author` parameter with your name.
 
@@ -22,7 +23,7 @@ Tasks:
 
 |       Name       |    Entity        | Tested dao impl    | Usecase diagram   | Class diagram   |
 |------------------|------------------|--------------------|-------------------|-----------------|
-| Vojtěch Sassmann | ChickenMutant    |        ?           |          ?        |     ?           |
+| Vojtěch Sassmann | Monster          |        ?           |          ?        |     ?           |
 |  Peter Balčirák  |        ?         |        ?           |          ?        |     ?           |
 |  Pavel Vyskočil  |        ?         |        ?           |          ?        |     ?           |
 |     Jan Gol      |        ?         |        ?           |          ?        |     ?           |

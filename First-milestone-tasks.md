@@ -26,7 +26,7 @@ Tasks:
 | Vojtěch Sassmann | Monster          |        ?           |          ?        |     ?           |
 |  Peter Balčirák  |        ?         |        ?           |          ?        |     ?           |
 |  Pavel Vyskočil  |        ?         |        ?           |          ?        |     ?           |
-|     Jan Gol      |        ?         |        ?           |          ?        |     ?           |
+|     Jan Gol      |        Area         |        ?           |          ?        |     ?           |
 
 Additional notes:
 

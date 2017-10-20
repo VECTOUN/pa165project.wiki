@@ -23,10 +23,10 @@ Tasks:
 
 |       Name       |    Entity        | Tested dao impl    | Usecase diagram   | Class diagram   |
 |------------------|------------------|--------------------|-------------------|-----------------|
-| Vojtěch Sassmann | Monster          |        ?           |          ?        |     ?           |
-|  Peter Balčirák  |        ?         |        ?           |          ?        |     ?           |
-|  Pavel Vyskočil  |        ?         |        ?           |          ?        |     ?           |
-|     Jan Gol      |        Area         |        ?           |          ?        |     ?           |
+| Vojtěch Sassmann | Monster          |        ?           |          -        |     ?           |
+|  Peter Balčirák  |        User      |        ?           |          -        |     ?           |
+|  Pavel Vyskočil  |        Weapon    |        ?           |          X        |     ?           |
+|     Jan Gol      |        Area      |        ?           |          -        |     ?           |
 
 Additional notes:
 

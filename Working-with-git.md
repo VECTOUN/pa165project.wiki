@@ -1,3 +1,16 @@
+## Nastavení upstream
+</pre>
+* Přidejte vazbu na centrální repozitář (upstream)
+<pre>
+cd ~/[cílová_složka]
+
+### pokud nemáte svůj SSH klíč
+git remote add upstream https://github.com/Vojtech-Sassmann/PA165.git
+
+### máte na GitHubu SSH klíč
+git remote add upstream git@github.com:Vojtech-Sassmann/PA165.git
+</pre>
+
 ## Jak stáhnout aktualizace kódu (z upstreamu)
 
 <pre>

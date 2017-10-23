@@ -23,7 +23,7 @@ Tasks:
 
 |       Name       |    Entity        | Tested dao impl    | Usecase diagram   | Class diagram   |
 |------------------|------------------|--------------------|-------------------|-----------------|
-| Vojtěch Sassmann | Monster          |        ?           |          -        |     X           |
+| Vojtěch Sassmann | Monster          |   WeaponDaoImpl    |          -        |     X           |
 |  Peter Balčirák  |        User      |        ?           |          -        |     -           |
 |  Pavel Vyskočil  |        Weapon    |        ?           |          X        |     -           |
 |     Jan Gol      |        Area      |        ?           |          -        |     -           |

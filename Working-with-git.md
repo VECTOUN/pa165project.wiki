@@ -5,7 +5,7 @@
 cd ~/[cílová_složka]
 
 ### pokud nemáte svůj SSH klíč
-git remote add upstream https://github.com/VECTOUN/PA165.git
+git remote add upstream https://github.com/VECTOUN/pa165project.git
 
 ### máte na GitHubu SSH klíč
 git remote add upstream git@github.com:VECTOUN/pa165project.git

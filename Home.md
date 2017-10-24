@@ -13,4 +13,4 @@ After a nuclear disaster there are a lot of mutans, zombies and other creatures 
 ![Use Case Diagram](https://github.com/Vojtech-Sassmann/pa165project/blob/master/wiki/PA165_UseCaseDiagram.jpg)
 
 ## Class diagram
-![Basic Class Diagram](https://github.com/Vojtech-Sassmann/pa165project/blob/master/wiki/PA165_classDiagramt.jpg?raw=true)
+![Basic Class Diagram](https://github.com/VECTOUN/pa165project/blob/master/wiki/PA165_classDiagramt.jpg?raw=true)

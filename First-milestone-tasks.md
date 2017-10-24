@@ -21,12 +21,12 @@ Before you will start working on the project dont forget to **fork it!** We will
 
 Tasks:
 
-|       Name       |    Entity        | Tested dao impl    | Usecase diagram   | Class diagram   |
+|       Name       |    Entity        | Tested dao         | Usecase diagram   | Class diagram   |
 |------------------|------------------|--------------------|-------------------|-----------------|
-| Vojtěch Sassmann | Monster          |   WeaponDaoImpl    |          -        |     X           |
-|  Peter Balčirák  |        User      |        ?           |          -        |     -           |
-|  Pavel Vyskočil  |        Weapon    |        ?           |          X        |     -           |
-|     Jan Gol      |        Area      |        ?           |          -        |     -           |
+| Vojtěch Sassmann | Monster          |   WeaponDao        |          -        |     X           |
+|  Peter Balčirák  |        User      |      MonsterDao    |          -        |     -           |
+|  Pavel Vyskočil  |        Weapon    |        AreaDao     |          X        |     -           |
+|     Jan Gol      |        Area      |        UserDao     |          -        |     -           |
 
 Additional notes:
 
